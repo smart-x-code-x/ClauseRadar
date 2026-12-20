@@ -1,0 +1,272 @@
+[
+  {
+    "risk_name": "Room Rent Capping",
+    "risk_weight": 9,
+    "seed_phrases": [
+      "room rent restricted to 1% of sum insured per day",
+      "daily room rent boarding and nursing expenses capped",
+      "single private ac room eligibility limit",
+      "room category sub-limit per day of hospitalization",
+      "icu charges capped at 2% of sum insured"
+    ],
+    "est_past_cases": 4280,
+    "common_outcome": "Partial claim deduction of 25% to 55% on total hospital bill when admitted to a higher room category.",
+    "landmark_citation": "NCDRC Revision Petition No. 2112/2018 (Room Rent Cap & Associated Charges)",
+    "recommendation": "Opt for a policy with 'No Room Rent Capping' or 'Any Room Category' to prevent cascading deductions."
+  },
+  {
+    "risk_name": "Proportionate Deduction",
+    "risk_weight": 10,
+    "seed_phrases": [
+      "proportionate deduction shall apply on associated medical expenses",
+      "if insured opts for higher room category all linked charges reduced proportionately",
+      "surgeon fees ot charges diagnostics scaled down in proportion to room rent",
+      "pro-rata deduction of hospitalization bill excluding medicines",
+      "associate medical expenses payable in proportion to eligible room rent"
+    ],
+    "est_past_cases": 5120,
+    "common_outcome": "Even doctor fees, OT, and diagnostics are slashed pro-rata, causing severe out-of-pocket burden.",
+    "landmark_citation": "IRDAI Master Circular on Standardization of Health Insurance (2020) - Clause on Associate Medical Expenses",
+    "recommendation": "Verify pharmacy and consumables are excluded from proportionate deduction, or upgrade to an uncapped room plan."
+  },
+  {
+    "risk_name": "Pre-Existing Disease Waiting Period",
+    "risk_weight": 8,
+    "seed_phrases": [
+      "pre-existing diseases shall be covered after 36 months of continuous coverage",
+      "waiting period of 48 months for pre-existing ailments and complications",
+      "ped waiting period of 3 years or 4 years from inception",
+      "any condition diagnosed or treated within 48 months prior to policy",
+      "expenses related to pre-existing disease excluded during initial waiting period"
+    ],
+    "est_past_cases": 6840,
+    "common_outcome": "Complete claim repudiation if hospitalization links back to diabetes, hypertension, or thyroid diagnosed earlier.",
+    "landmark_citation": "IRDAI (Health Insurance) Regulations 2024 - Max 36-Month PED Cap",
+    "recommendation": "Prefer plans with 12 to 24 months PED waiting period or PED buy-back riders."
+  },
+  {
+    "risk_name": "Zonal Co-Payment Trap",
+    "risk_weight": 8,
+    "seed_phrases": [
+      "zonal co-payment of 20% applicable if treatment is taken in zone a",
+      "insured opting for treatment in higher zone city shall bear co-pay",
+      "out-of-zone hospitalization attracts mandatory co-payment",
+      "tier 1 metro city treatment penalty for tier 2 or zone b policyholders",
+      "geographical zone upgrade co-pay deduction on admissible claim"
+    ],
+    "est_past_cases": 2390,
+    "common_outcome": "Policyholders from Zone B/C travelling to Delhi or Mumbai for tertiary care lose 10% to 25% of every claim.",
+    "landmark_citation": "Insurance Ombudsman Award (Mumbai) - Ref: MUM-H-041-2122-0845",
+    "recommendation": "Choose a Pan-India single-zone policy or ensure Zone A coverage if metro hospitalization is likely."
+  },
+  {
+    "risk_name": "Specific Disease Waiting Period",
+    "risk_weight": 6,
+    "seed_phrases": [
+      "24 months waiting period for specific illnesses like cataract hernia piles",
+      "two year waiting period for joint replacement knee replacement",
+      "specified diseases and surgical procedures excluded for first 24 months",
+      "slow growing conditions kidney stones gallstones waiting period",
+      "hysterectomy sinusitis benign prostatic hypertrophy waiting period"
+    ],
+    "est_past_cases": 3450,
+    "common_outcome": "Planned surgeries within the first 2 years are rejected outright despite no prior history.",
+    "landmark_citation": "NCDRC Appeal No. 412/2019 (Specific Disease Exclusion Clarity)",
+    "recommendation": "Check the list of 24-month specified illnesses before scheduling elective procedures."
+  },
+  {
+    "risk_name": "Consumables Exclusion",
+    "risk_weight": 7,
+    "seed_phrases": [
+      "non-medical expenses and consumables listed in annexure are excluded",
+      "gloves syringes masks cotton bandages not payable under policy",
+      "surgical consumables and disposables excluded from admissible claim",
+      "irdai list i non-payable items deducted from hospital bill",
+      "administrative admission charges registration and consumables borne by insured"
+    ],
+    "est_past_cases": 4910,
+    "common_outcome": "10% to 18% of surgical and ICU bills are deducted at discharge as non-payable items.",
+    "landmark_citation": "IRDAI Guidelines on Standardization of Exclusions (2019) - List I",
+    "recommendation": "Add a Consumables Cover / Non-Medical Expenses rider to recover full ICU and surgical bills."
+  },
+  {
+    "risk_name": "Disease-Wise Sub-Limits",
+    "risk_weight": 8,
+    "seed_phrases": [
+      "cataract surgery capped at rs 40000 per eye",
+      "knee replacement and hip joint replacement subject to sub-limit",
+      "modern treatment procedures capped at 50% of sum insured",
+      "robotic surgery cyberknife stem cell therapy sub-limit",
+      "maximum liability for listed procedures restricted to fixed amount"
+    ],
+    "est_past_cases": 3180,
+    "common_outcome": "Insurer pays only Rs. 40,000-Rs. 75,000 even when the policy sum insured is Rs. 10 Lakhs or higher.",
+    "landmark_citation": "State Consumer Disputes Redressal Commission (Delhi) - Case No. SC/7/CC/215/2020",
+    "recommendation": "Avoid policies with fixed rupee caps on cataract, joint replacement, or modern treatments."
+  },
+  {
+    "risk_name": "Non-Disclosure & Material Misrepresentation",
+    "risk_weight": 10,
+    "seed_phrases": [
+      "policy shall be void ab initio in case of non-disclosure of material facts",
+      "misrepresentation or suppression of medical history leads to forfeiture",
+      "failure to disclose prior hospitalization or chronic illness at proposal",
+      "insurer reserves right to cancel policy for incorrect declaration",
+      "claim repudiated due to suppression of pre-existing medical condition"
+    ],
+    "est_past_cases": 5670,
+    "common_outcome": "Total claim rejection and policy cancellation with forfeiture of paid premiums.",
+    "landmark_citation": "Supreme Court of India - Manmohan Nanda vs United India Assurance (2021)",
+    "recommendation": "Ensure every past diagnosis, surgery, and regular medication is documented in the proposal form."
+  },
+  {
+    "risk_name": "Moratorium & Contestability Limits",
+    "risk_weight": 6,
+    "seed_phrases": [
+      "after completion of 60 months continuous coverage no claim contestable",
+      "moratorium period of 8 years or 5 years excluding proven fraud",
+      "non-disclosure cannot be invoked after moratorium period",
+      "portability continuity benefits subject to moratorium completion",
+      "insurer right to contest claim during initial moratorium years"
+    ],
+    "est_past_cases": 1420,
+    "common_outcome": "Claims within the initial 5 years face strict scrutiny for unverified medical history.",
+    "landmark_citation": "IRDAI Master Circular on Health Insurance (2024) - 60-Month Moratorium Rule",
+    "recommendation": "Maintain uninterrupted policy renewals to lock in the 60-month statutory moratorium protection."
+  },
+  {
+    "risk_name": "Restoration Benefit Restrictions",
+    "risk_weight": 5,
+    "seed_phrases": [
+      "restoration of sum insured applicable only for unrelated illness",
+      "reinstatement triggered only after complete exhaustion of base sum insured",
+      "restoration benefit cannot be used for same person same illness",
+      "restore sum insured excluded for subsequent claim of identical disease",
+      "unlimited restoration limited to 100% per single claim"
+    ],
+    "est_past_cases": 1890,
+    "common_outcome": "Second hospitalization for the same illness in a policy year is denied restored coverage.",
+    "landmark_citation": "Insurance Ombudsman Award (Bengaluru) - Ref: BNG-H-019-2223-0312",
+    "recommendation": "Look for policies offering 'Unlimited Restoration for Same and Unrelated Illness'."
+  },
+  {
+    "risk_name": "AYUSH Treatment Sub-Limits",
+    "risk_weight": 4,
+    "seed_phrases": [
+      "ayush treatment covered up to 25% of sum insured",
+      "ayurveda yoga unani siddha homeopathy restricted to government hospital",
+      "ayush inpatient hospitalization subject to sub-limit",
+      "alternative medicine expenses capped per policy year",
+      "non-allopathic treatment excluded unless in NABH accredited center"
+    ],
+    "est_past_cases": 980,
+    "common_outcome": "Private Ayurveda or Homeopathy inpatient claims are capped or rejected due to facility accreditation rules.",
+    "landmark_citation": "IRDAI Guidelines on AYUSH Coverage (2024)",
+    "recommendation": "Confirm AYUSH coverage up to 100% of sum insured in NABH-accredited centers if preferred."
+  },
+  {
+    "risk_name": "Permanent Exclusions",
+    "risk_weight": 9,
+    "seed_phrases": [
+      "diagnostic only hospitalization without active line of treatment excluded",
+      "rest cure domiciliary convalescence and unproven treatments excluded",
+      "obesity weight control cosmetic plastic surgery permanently excluded",
+      "substance abuse alcohol drug addiction related illness excluded",
+      "adventure sports hazardous activities self-inflicted injury excluded"
+    ],
+    "est_past_cases": 3920,
+    "common_outcome": "Hospitalization primarily for investigation/evaluation without active treatment is rejected.",
+    "landmark_citation": "NCDRC First Appeal No. 789/2017 (Diagnostic vs Active Treatment)",
+    "recommendation": "Ensure inpatient admissions document active medical/surgical intervention, not purely diagnostic workup."
+  },
+  {
+    "risk_name": "Senior Citizen Mandatory Co-Payment",
+    "risk_weight": 8,
+    "seed_phrases": [
+      "mandatory co-payment of 20% for insured aged above 60 years",
+      "senior citizen entry age attracts 30% co-pay on every claim",
+      "co-payment applicable on all admissible claims for age 61 and above",
+      "insured shall bear fixed percentage of admissible claim amount",
+      "age-based co-payment waiver not available"
+    ],
+    "est_past_cases": 3540,
+    "common_outcome": "20% to 30% of every hospital bill must be paid out-of-pocket regardless of sum insured.",
+    "landmark_citation": "Insurance Ombudsman Award (Chennai) - Ref: CHN-H-011-2122-0519",
+    "recommendation": "Seek senior plans with 0% co-payment or an optional co-pay waiver add-on."
+  },
+  {
+    "risk_name": "Maternity & Newborn Waiting Period",
+    "risk_weight": 5,
+    "seed_phrases": [
+      "maternity expenses covered after waiting period of 36 months",
+      "delivery expenses capped at rs 50000 for normal and caesarean",
+      "newborn baby cover limited to 90 days post delivery",
+      "pre-natal and post-natal expenses excluded from maternity benefit",
+      "maternity benefit restricted to two deliveries during lifetime"
+    ],
+    "est_past_cases": 1640,
+    "common_outcome": "Expectant parents face unexpected delivery caps and denied C-section or NICU charges.",
+    "landmark_citation": "Insurance Ombudsman Award (Hyderabad) - Ref: HYD-H-025-2223-0190",
+    "recommendation": "Verify maternity waiting period (24 vs 36 months) and NICU coverage limits before family planning."
+  },
+  {
+    "risk_name": "TPA Intimation & Documentation Delay",
+    "risk_weight": 7,
+    "seed_phrases": [
+      "written intimation must be given within 24 hours of emergency hospitalization",
+      "planned hospitalization requires 48 hours prior intimation to tpa",
+      "reimbursement claim documents must be submitted within 15 days of discharge",
+      "delay in claim intimation or document submission may result in repudiation",
+      "failure to submit original bills and discharge summary within stipulated time"
+    ],
+    "est_past_cases": 2870,
+    "common_outcome": "Procedural delays trigger technical rejections unless condonation is sought via Ombudsman.",
+    "landmark_citation": "Supreme Court of India - Gurshinder Singh vs Shriram General Insurance (2020)",
+    "recommendation": "Notify the insurer/TPA immediately upon admission and submit reimbursement papers within 15 days."
+  },
+  {
+    "risk_name": "Reasonable and Customary Charges",
+    "risk_weight": 7,
+    "seed_phrases": [
+      "expenses limited to reasonable and customary charges in same geographical area",
+      "insurer reserves right to cap surgeon and hospital fees as per prevailing rates",
+      "charges exceeding standard market tariff for similar procedure disallowed",
+      "arbitrary deduction under reasonable and customary clause",
+      "usual customary and reasonable fee schedule applied by tpa"
+    ],
+    "est_past_cases": 2760,
+    "common_outcome": "TPAs arbitrarily trim surgeon or implant charges by 15% to 30% citing internal rate benchmarks.",
+    "landmark_citation": "Insurance Ombudsman Award (Delhi) - Ref: DEL-H-033-2223-0614",
+    "recommendation": "Use network hospitals for cashless pre-authorization to lock in agreed package tariffs."
+  },
+  {
+    "risk_name": "Initial 30-Day Waiting Period",
+    "risk_weight": 5,
+    "seed_phrases": [
+      "30 days initial waiting period from policy commencement date",
+      "any illness contracted within first 30 days excluded except accident",
+      "claims arising during initial 30 day cooling period not payable",
+      "thirty day waiting period applicable on fresh policy issuance",
+      "accidental injuries covered from day one while illnesses wait 30 days"
+    ],
+    "est_past_cases": 1520,
+    "common_outcome": "Non-accidental hospitalizations in month 1 are automatically rejected.",
+    "landmark_citation": "IRDAI Standard Health Insurance Terms (2020) - Waiting Period Clause 4.1",
+    "recommendation": "Ensure continuous renewal without breaks so the 30-day initial waiting period never resets."
+  },
+  {
+    "risk_name": "Daycare & OPD Exclusion",
+    "risk_weight": 6,
+    "seed_phrases": [
+      "minimum 24 consecutive hours of hospitalization required for claim",
+      "outpatient department opd consultations and pharmacy bills excluded",
+      "only listed daycare procedures covered under policy",
+      "hospitalization less than 24 hours rejected as opd treatment",
+      "dental treatment and spectacles excluded unless due to accident"
+    ],
+    "est_past_cases": 2410,
+    "common_outcome": "Short-stay procedures not on the daycare list are denied for failing the 24-hour rule.",
+    "landmark_citation": "NCDRC Revision Petition No. 1456/2018 (Daycare Technological Advancement)",
+    "recommendation": "Prefer policies covering 'All Daycare Procedures' rather than a restricted fixed list."
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "room_rent": {
+    "label": "Room Rent & ICU Limit",
+    "ideal_clause": "No room rent capping; any room category including single private AC room and ICU covered up to 100% of sum insured at actuals without proportionate deduction.",
+    "industry_standard": "Single Private AC Room / No Cap"
+  },
+  "co_payment": {
+    "label": "Mandatory Co-Payment",
+    "ideal_clause": "Zero percent mandatory co-payment across all ages and network hospitals; 100% of admissible claim borne by insurer.",
+    "industry_standard": "0% Co-Pay"
+  },
+  "ped_waiting": {
+    "label": "Pre-Existing Disease (PED) Waiting",
+    "ideal_clause": "Pre-existing diseases covered after a short waiting period of 24 months or less of continuous coverage.",
+    "industry_standard": "24 Months Max"
+  },
+  "zonal_penalty": {
+    "label": "Geographic / Zonal Co-Pay",
+    "ideal_clause": "Pan-India single zone coverage with zero zonal co-payment penalty regardless of city or tier of hospital treatment.",
+    "industry_standard": "No Zonal Penalty (Pan-India)"
+  },
+  "pre_post_hospitalization": {
+    "label": "Pre & Post Hospitalization",
+    "ideal_clause": "60 days pre-hospitalization and 90 to 180 days post-hospitalization medical expenses covered in full.",
+    "industry_standard": "60 Days Pre / 90+ Days Post"
+  },
+  "consumables": {
+    "label": "Consumables & Non-Medical Items",
+    "ideal_clause": "All listed surgical consumables, disposables, PPE, gloves, syringes, and non-medical items covered up to sum insured.",
+    "industry_standard": "Consumables Covered"
+  },
+  "restoration": {
+    "label": "Sum Insured Restoration",
+    "ideal_clause": "Unlimited 100% restoration of sum insured for both same and unrelated illnesses within the policy year.",
+    "industry_standard": "100% Unlimited Restoration"
+  }
+}

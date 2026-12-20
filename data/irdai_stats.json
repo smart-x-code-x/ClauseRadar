@@ -1,0 +1,142 @@
+{
+  "Star Health": {
+    "aliases": ["star health", "star health and allied insurance", "star health & allied"],
+    "claim_settlement_ratio": 90.2,
+    "overall_rejection_rate": 9.8,
+    "incurred_claim_ratio_icr": 66.5,
+    "irdai_risk_category": "Moderate Scrutiny",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 7.4,
+      "1_lakh_to_10_lakhs": 11.2,
+      "10_lakhs_to_1_crore": 16.8,
+      "above_1_crore": 22.5
+    },
+    "high_value_scrutiny_alert": "Elevated TPA medical necessity audits on claims above Rs. 10 Lakhs; strict enforcement of room rent proportionate deductions and PED non-disclosure checks."
+  },
+  "HDFC ERGO": {
+    "aliases": ["hdfc ergo", "hdfc ergo general insurance"],
+    "claim_settlement_ratio": 98.1,
+    "overall_rejection_rate": 1.9,
+    "incurred_claim_ratio_icr": 78.4,
+    "irdai_risk_category": "Low Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 1.5,
+      "1_lakh_to_10_lakhs": 2.3,
+      "10_lakhs_to_1_crore": 4.8,
+      "above_1_crore": 7.2
+    },
+    "high_value_scrutiny_alert": "Low overall repudiation, though high-value oncology and cardiac claims above Rs. 10 Lakhs undergo secondary clinical verification."
+  },
+  "Care Health": {
+    "aliases": ["care health", "care health insurance", "religare health"],
+    "claim_settlement_ratio": 91.8,
+    "overall_rejection_rate": 8.2,
+    "incurred_claim_ratio_icr": 63.2,
+    "irdai_risk_category": "Moderate Scrutiny",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 6.5,
+      "1_lakh_to_10_lakhs": 9.4,
+      "10_lakhs_to_1_crore": 14.9,
+      "above_1_crore": 19.6
+    },
+    "high_value_scrutiny_alert": "Frequent scrutiny on consumables, non-allopathic treatments, and specific 24-month disease waiting periods for mid-to-high value claims."
+  },
+  "Niva Bupa": {
+    "aliases": ["niva bupa", "max bupa", "niva bupa health insurance"],
+    "claim_settlement_ratio": 93.4,
+    "overall_rejection_rate": 6.6,
+    "incurred_claim_ratio_icr": 64.9,
+    "irdai_risk_category": "Low to Moderate Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 5.1,
+      "1_lakh_to_10_lakhs": 7.8,
+      "10_lakhs_to_1_crore": 12.1,
+      "above_1_crore": 16.4
+    },
+    "high_value_scrutiny_alert": "Zonal upgrade co-pays and pre-existing hypertension/diabetes disclosure audits are common triggers on claims exceeding Rs. 10 Lakhs."
+  },
+  "ICICI Lombard": {
+    "aliases": ["icici lombard", "icici lombard general insurance"],
+    "claim_settlement_ratio": 96.8,
+    "overall_rejection_rate": 3.2,
+    "incurred_claim_ratio_icr": 79.1,
+    "irdai_risk_category": "Low Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 2.4,
+      "1_lakh_to_10_lakhs": 3.9,
+      "10_lakhs_to_1_crore": 6.7,
+      "above_1_crore": 9.5
+    },
+    "high_value_scrutiny_alert": "Strong settlement track record; high-value claims face standard itemized billing verification and non-payable consumables deduction."
+  },
+  "Go Digit": {
+    "aliases": ["go digit", "digit insurance", "go digit general insurance"],
+    "claim_settlement_ratio": 95.6,
+    "overall_rejection_rate": 4.4,
+    "incurred_claim_ratio_icr": 73.8,
+    "irdai_risk_category": "Low Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 3.6,
+      "1_lakh_to_10_lakhs": 5.2,
+      "10_lakhs_to_1_crore": 8.9,
+      "above_1_crore": 12.8
+    },
+    "high_value_scrutiny_alert": "Digital-first adjudication; claims above Rs. 10 Lakhs require complete indoor case papers and diagnostic trail to avoid delay or repudiation."
+  },
+  "LIC": {
+    "aliases": ["lic", "life insurance corporation", "lic of india"],
+    "claim_settlement_ratio": 98.6,
+    "overall_rejection_rate": 1.4,
+    "incurred_claim_ratio_icr": 81.2,
+    "irdai_risk_category": "Low Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 1.1,
+      "1_lakh_to_10_lakhs": 1.8,
+      "10_lakhs_to_1_crore": 3.5,
+      "above_1_crore": 5.9
+    },
+    "high_value_scrutiny_alert": "Early-claim investigations under Section 45 of Insurance Act apply strictly within 3 years of policy issuance for high-value life/health riders."
+  },
+  "New India Assurance": {
+    "aliases": ["new india assurance", "the new india assurance"],
+    "claim_settlement_ratio": 94.1,
+    "overall_rejection_rate": 5.9,
+    "incurred_claim_ratio_icr": 94.6,
+    "irdai_risk_category": "Moderate Scrutiny",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 4.8,
+      "1_lakh_to_10_lakhs": 6.9,
+      "10_lakhs_to_1_crore": 11.4,
+      "above_1_crore": 15.2
+    },
+    "high_value_scrutiny_alert": "PSU TPA processing; strict adherence to reasonable and customary charges, room rent caps, and sub-limits on cataract and knee replacement."
+  },
+  "Bajaj Allianz": {
+    "aliases": ["bajaj allianz", "bajaj allianz general insurance"],
+    "claim_settlement_ratio": 95.1,
+    "overall_rejection_rate": 4.9,
+    "incurred_claim_ratio_icr": 76.3,
+    "irdai_risk_category": "Low to Moderate Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 3.9,
+      "1_lakh_to_10_lakhs": 5.8,
+      "10_lakhs_to_1_crore": 9.6,
+      "above_1_crore": 13.4
+    },
+    "high_value_scrutiny_alert": "Claims over Rs. 10 Lakhs trigger mandatory field investigation for PED history and strict verification of 48-hour emergency intimation."
+  },
+  "Tata AIG": {
+    "aliases": ["tata aig", "tata aig general insurance"],
+    "claim_settlement_ratio": 96.4,
+    "overall_rejection_rate": 3.6,
+    "incurred_claim_ratio_icr": 74.5,
+    "irdai_risk_category": "Low Risk",
+    "rejection_rate_by_claim_amount": {
+      "below_1_lakh": 2.8,
+      "1_lakh_to_10_lakhs": 4.2,
+      "10_lakhs_to_1_crore": 7.4,
+      "above_1_crore": 10.6
+    },
+    "high_value_scrutiny_alert": "Generally consumer-friendly settlement; high-value claims undergo robotic/modern-treatment sub-limit checks and consumables verification."
+  }
+}

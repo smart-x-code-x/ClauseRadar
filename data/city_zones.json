@@ -1,0 +1,28 @@
+{
+  "Zone A": [
+    "Delhi",
+    "New Delhi",
+    "Mumbai",
+    "Thane",
+    "Gurugram",
+    "Noida",
+    "Bengaluru",
+    "Hyderabad",
+    "Chennai",
+    "Kolkata"
+  ],
+  "Zone B": [
+    "Dehradun",
+    "Pune",
+    "Ahmedabad",
+    "Jaipur",
+    "Chandigarh",
+    "Lucknow",
+    "Indore",
+    "Kochi",
+    "Surat"
+  ],
+  "Zone C": [
+    "rest_of_india"
+  ]
+}
